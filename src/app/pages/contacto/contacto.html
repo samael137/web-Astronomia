@@ -1,0 +1,126 @@
+<main class="container" role="main">
+  <div class="contact-grid">
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <section aria-labelledby="titulo-contacto">
+      <h2 id="titulo-contacto">¡Hablemos del Cosmos!</h2>
+
+      <!-- PERFIL -->
+      <article class="perfil" aria-label="Perfil">
+        <img src="/imagenes/boca.jpg" alt="Foto de perfil de Yuliño" />
+        <div class="bio">
+          <h3>Yuliño</h3>
+          <p>Soy estudiante/aficionado de astronomía. En este proyecto (Cosmos) comparto imágenes, datos curiosos y recursos para aprender sobre el universo.</p>
+          <p><strong>Intereses:</strong> astronomía observacional, programación de proyectos con Arduino, divulgación científica.</p>
+        </div>
+      </article>
+
+      <!-- TABLA DE INFORMACIÓN -->
+      <section aria-labelledby="info-basica">
+        <h3 id="info-basica">Información básica</h3>
+        <table class="info" aria-describedby="descripcion-tabla">
+          <caption id="descripcion-tabla" class="table-caption">
+            Datos de contacto y perfil.
+          </caption>
+          <thead>
+            <tr>
+              <th>Dato</th>
+              <th>Detalle</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th>Nombre</th><td>YUNIOR YULIÑO</td></tr>
+            <tr><th>Correo</th><td><a href="mailto:yulius@gmail.com">yulius@gmail.com</a></td></tr>
+            <tr><th>Carrera</th><td>Ingeniería de Sistemas</td></tr>
+            <tr><th>Universidad</th><td>UNAJMA</td></tr>
+            <tr><th>Rol en proyecto</th><td>Autor / Desarrollador</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- FORMULARIO DE CONTACTO -->
+      <section aria-labelledby="form-contacto">
+        <h3 id="form-contacto">Enviar mensaje</h3>
+        <form class="contacto-form" (ngSubmit)="onSubmit()" #contactForm="ngForm">
+          <div class="form-row">
+            <div class="form-field flex-1">
+              <label for="nombre">Nombre</label>
+              <input 
+                id="nombre" 
+                name="nombre" 
+                type="text" 
+                placeholder="Tu nombre" 
+                [(ngModel)]="formData.nombre"
+                required>
+            </div>
+            <div class="form-field form-field-small">
+              <label for="telefono">Teléfono</label>
+              <input 
+                id="telefono" 
+                name="telefono" 
+                type="text" 
+                placeholder="+51 9********"
+                [(ngModel)]="formData.telefono">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="correo">Correo electrónico</label>
+            <input 
+              id="correo" 
+              name="correo" 
+              type="email" 
+              placeholder=" "
+              [(ngModel)]="formData.correo"
+              required>
+          </div>
+
+          <div class="form-field">
+            <label for="mensaje">Mensaje</label>
+            <textarea 
+              id="mensaje" 
+              name="mensaje" 
+              placeholder="Escribe tu consulta..."
+              [(ngModel)]="formData.mensaje"
+              required></textarea>
+          </div>
+
+          <div class="form-submit">
+            <button class="btn" type="submit" [disabled]="!contactForm.form.valid">
+              Enviar mensaje
+            </button>
+          </div>
+        </form>
+      </section>
+    </section>
+
+    <!-- ASIDE: enlaces externos / redes -->
+    <aside class="sidebar" aria-labelledby="titulo-aside">
+      <h3 id="titulo-aside">Redes y recursos</h3>
+
+      <div class="redes">
+        <h4>Recursos espaciales</h4>
+        <ul>
+          <li><a href="https://www.nasa.gov/" target="_blank" rel="noopener">NASA (sitio oficial)</a></li>
+          <li><a href="https://www.esa.int/" target="_blank" rel="noopener">ESA (Agencia Espacial Europea)</a></li>
+          <li><a href="https://apod.nasa.gov/" target="_blank" rel="noopener">APOD (Astronomy Picture of the Day)</a></li>
+        </ul>
+      </div>
+
+      <div class="redes">
+        <h4>Sígueme</h4>
+        <ul>
+          <li><a href="https://facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </div>
+
+      <div class="datos-rapidos">
+        <h4>Datos rápidos</h4>
+        <p>Enlaces útiles para estudios y proyectos: datasets, imágenes públicas (NASA/ESA) y tutoriales para montar observaciones con tu propio equipo.</p>
+      </div>
+    </aside>
+  </div>
+</main>

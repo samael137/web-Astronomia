@@ -1,0 +1,704 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Hero Section */
+.hero-singularidad {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: radial-gradient(circle, #000000 0%, #1a0033 50%, #000000 100%);
+  border-radius: 16px;
+  color: white;
+  margin-bottom: 3rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7), inset 0 0 50px rgba(138, 43, 226, 0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-singularidad::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(138, 43, 226, 0.4), transparent);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.5; }
+  50% { transform: translate(-50%, -50%) scale(1.5); opacity: 0.2; }
+}
+
+.hero-singularidad h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 0 0 20px rgba(138, 43, 226, 0.8);
+  position: relative;
+  z-index: 1;
+}
+
+.hero-singularidad p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+/* Singularidad Principal */
+.singularidad-principal {
+  margin-bottom: 4rem;
+}
+
+.singularidad-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 2rem;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.singularidad-imagen {
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 0 40px rgba(138, 43, 226, 0.6), 0 8px 24px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.singularidad-imagen:hover {
+  transform: scale(1.05) rotate(5deg);
+}
+
+.singularidad-info h3 {
+  font-size: 2rem;
+  background: linear-gradient(135deg, #000000 0%, #8a2be2 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 1rem;
+}
+
+.singularidad-info p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.datos-singularidad {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dato-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.8rem;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 8px;
+  border-left: 4px solid #8a2be2;
+}
+
+.dato-label {
+  font-weight: 600;
+  color: #000;
+}
+
+.dato-valor {
+  color: #8a2be2;
+  font-weight: 600;
+}
+
+/* Tipos de Singularidad */
+.tipos-singularidad {
+  margin-bottom: 4rem;
+}
+
+.tipos-singularidad h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.clasificacion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.clase-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-top: 4px solid;
+}
+
+.tipo-puntual { border-top-color: #000000; }
+.tipo-anillo { border-top-color: #8a2be2; }
+.tipo-desnuda { border-top-color: #ff1493; }
+.tipo-cosmologica { border-top-color: #4169e1; }
+
+.clase-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(138, 43, 226, 0.3);
+}
+
+.clase-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.clase-letra {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #000;
+}
+
+.clase-temp {
+  font-size: 0.9rem;
+  padding: 0.4rem 0.8rem;
+  background: #f8f9fa;
+  border-radius: 20px;
+  color: #666;
+}
+
+.clase-card h4 {
+  font-size: 1.4rem;
+  color: #333;
+  margin-bottom: 0.8rem;
+}
+
+.clase-card p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.ejemplo {
+  font-size: 0.9rem;
+  color: #8a2be2;
+  font-style: italic;
+  font-weight: 600;
+}
+
+/* Conceptos Clave */
+.conceptos-clave {
+  margin-bottom: 4rem;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #1a0033 0%, #2d0052 100%);
+  border-radius: 16px;
+  color: white;
+}
+
+.conceptos-clave h3 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.conceptos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.concepto-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid rgba(138, 43, 226, 0.3);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.concepto-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(138, 43, 226, 0.4);
+  border-color: rgba(138, 43, 226, 0.6);
+}
+
+.concepto-icono {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.concepto-card h4 {
+  font-size: 1.4rem;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.concepto-card p {
+  color: #ccc;
+  line-height: 1.6;
+}
+
+/* Teorías */
+.teorias-section {
+  margin-bottom: 4rem;
+}
+
+.teorias-section h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.teorias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.teoria-card {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #8a2be2;
+  transition: all 0.3s ease;
+}
+
+.teoria-card:hover {
+  transform: translateX(10px);
+  box-shadow: 0 8px 25px rgba(138, 43, 226, 0.3);
+}
+
+.teoria-card h4 {
+  font-size: 1.3rem;
+  color: #000;
+  margin-bottom: 1rem;
+}
+
+.teoria-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Paradojas */
+.paradojas-section {
+  margin-bottom: 4rem;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 16px;
+}
+
+.paradojas-section h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 3rem;
+}
+
+.paradojas-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.paradoja-item {
+  display: flex;
+  gap: 2rem;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.paradoja-item:hover {
+  transform: translateX(10px);
+  box-shadow: 0 8px 25px rgba(138, 43, 226, 0.3);
+}
+
+.paradoja-numero {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #000000 0%, #8a2be2 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(138, 43, 226, 0.4);
+}
+
+.paradoja-content h4 {
+  font-size: 1.3rem;
+  color: #000;
+  margin-bottom: 0.5rem;
+}
+
+.paradoja-content p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Tabla de Comparación */
+.diferencias-section {
+  margin-bottom: 4rem;
+}
+
+.diferencias-section h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.comparacion-table {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.table-header,
+.table-row {
+  display: grid;
+  grid-template-columns: 2fr 2fr 2fr;
+  gap: 1rem;
+  padding: 1.5rem;
+  align-items: center;
+}
+
+.table-header {
+  background: linear-gradient(135deg, #000000 0%, #8a2be2 100%);
+  color: white;
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.table-row {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.table-row:hover {
+  background: #f8f9fa;
+}
+
+.highlight-col {
+  color: #1b072e;
+  font-weight: 600;
+}
+
+.col {
+  text-align: center;
+}
+
+.col:first-child {
+  text-align: left;
+}
+
+/* Científicos */
+.cientificos-section {
+  margin-bottom: 4rem;
+}
+
+.cientificos-section h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.cientificos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.cientifico-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  border-top: 4px solid #8a2be2;
+  transition: all 0.3s ease;
+}
+
+.cientifico-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(138, 43, 226, 0.3);
+}
+
+.cientifico-nombre {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #8a2be2;
+}
+
+.cientifico-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Curiosidades */
+.curiosidades-singularidad {
+  margin-bottom: 4rem;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #ffeef8 0%, #e6e6fa 100%);
+  border-radius: 16px;
+}
+
+.curiosidades-singularidad h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.curiosidades-singularidad ul {
+  list-style: none;
+  padding: 0;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.curiosidades-singularidad li {
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  padding-left: 3rem;
+  position: relative;
+  transition: all 0.3s ease;
+  line-height: 1.7;
+  color: #555;
+}
+
+.curiosidades-singularidad li::before {
+  content: '🎯';
+  position: absolute;
+  left: 1rem;
+  font-size: 1.5rem;
+}
+
+.curiosidades-singularidad li:hover {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  transform: translateX(10px);
+  box-shadow: 0 5px 20px rgba(138, 43, 226, 0.2);
+}
+
+/* Subtemas */
+.subtemas-singularidad {
+  margin-bottom: 4rem;
+}
+
+.subtemas-singularidad h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.subtemas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.subtema-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.subtema-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #000000, #8a2be2);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.subtema-card:hover::before {
+  transform: scaleX(1);
+}
+
+.subtema-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(138, 43, 226, 0.3);
+}
+
+.subtema-icon {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.subtema-card h4 {
+  font-size: 1.4rem;
+  color: #000;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.subtema-card p {
+  color: #666;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.subtema-arrow {
+  display: block;
+  text-align: center;
+  font-size: 1.5rem;
+  color: #8a2be2;
+  font-weight: 700;
+}
+
+/* CTA Section */
+.cta-singularidad {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #000000 0%, #8a2be2 100%);
+  border-radius: 16px;
+  color: white;
+  box-shadow: 0 10px 30px rgba(138, 43, 226, 0.4);
+}
+
+.cta-singularidad h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.cta-singularidad p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-cta {
+  padding: 1rem 2rem;
+  background: white;
+  color: #8a2be2;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  background: #f8f9fa;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: #8a2be2;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .hero-singularidad h2,
+  .tipos-singularidad h3,
+  .conceptos-clave h3,
+  .teorias-section h3,
+  .paradojas-section h3,
+  .diferencias-section h3,
+  .cientificos-section h3,
+  .curiosidades-singularidad h3,
+  .subtemas-singularidad h3,
+  .cta-singularidad h3 {
+    font-size: 1.5rem;
+  }
+
+  .singularidad-content {
+    grid-template-columns: 1fr;
+  }
+
+  .table-header,
+  .table-row {
+    grid-template-columns: 1fr;
+    text-align: left !important;
+  }
+
+  .col {
+    text-align: left !important;
+  }
+
+  .highlight-col::before {
+    content: '→ ';
+  }
+
+  .paradoja-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .paradoja-content {
+    text-align: left;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+
+  .btn-cta {
+    width: 100%;
+  }
+}

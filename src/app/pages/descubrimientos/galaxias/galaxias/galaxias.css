@@ -1,0 +1,454 @@
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* Hero Galaxias */
+.hero-galaxias {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, rgba(26, 31, 58, 0.4), rgba(183, 148, 246, 0.1));
+  border-radius: 16px;
+  margin-bottom: 50px;
+  border: 1px solid rgba(183, 148, 246, 0.2);
+}
+
+.hero-galaxias h2 {
+  color: var(--acento-suave);
+  font-size: 3rem;
+  margin: 0 0 20px 0;
+  text-shadow: 0 0 25px rgba(183, 148, 246, 0.5);
+}
+
+.hero-galaxias p {
+  color: var(--texto);
+  font-size: 1.2rem;
+  margin: 0;
+  opacity: 0.95;
+  line-height: 1.8;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Tipos de Galaxias */
+.tipos-galaxias {
+  margin: 50px 0;
+}
+
+.tipos-galaxias h3 {
+  color: var(--acento-suave);
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 35px;
+  text-shadow: 0 0 15px rgba(183, 148, 246, 0.3);
+}
+
+.tipos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.tipo-card {
+  background: linear-gradient(135deg, rgba(26, 31, 58, 0.5), rgba(183, 148, 246, 0.05));
+  padding: 30px 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(183, 148, 246, 0.2);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.tipo-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(183, 148, 246, 0.3);
+  border-color: var(--acento);
+}
+
+.tipo-icon {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+  filter: drop-shadow(0 0 10px rgba(183, 148, 246, 0.5));
+}
+
+.tipo-card h4 {
+  color: var(--acento-suave);
+  font-size: 1.4rem;
+  margin: 15px 0 10px 0;
+}
+
+.tipo-card p {
+  color: var(--texto);
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin: 0;
+}
+
+/* Estadísticas */
+.estadisticas-galaxias {
+  margin: 50px 0;
+  padding: 40px;
+  background: rgba(183, 148, 246, 0.05);
+  border-radius: 16px;
+  border: 1px solid rgba(183, 148, 246, 0.2);
+}
+
+.estadisticas-galaxias h3 {
+  color: var(--acento-suave);
+  font-size: 2.2rem;
+  text-align: center;
+  margin: 0 0 35px 0;
+  text-shadow: 0 0 15px rgba(183, 148, 246, 0.3);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.stat-item {
+  text-align: center;
+  padding: 25px 15px;
+  background: rgba(26, 31, 58, 0.4);
+  border-radius: 12px;
+  border: 1px solid rgba(183, 148, 246, 0.15);
+  transition: all 0.3s ease;
+}
+
+.stat-item:hover {
+  transform: scale(1.05);
+  border-color: var(--acento);
+}
+
+.stat-number {
+  color: var(--dorado);
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  text-shadow: 0 0 15px rgba(255, 216, 141, 0.5);
+}
+
+.stat-label {
+  color: var(--texto);
+  font-size: 0.95rem;
+  opacity: 0.9;
+  line-height: 1.4;
+}
+
+/* Galaxias Destacadas */
+.galaxias-destacadas {
+  margin: 50px 0;
+}
+
+.galaxias-destacadas h3 {
+  color: var(--acento-suave);
+  font-size: 2.2rem;
+  text-align: center;
+  margin-bottom: 35px;
+  text-shadow: 0 0 15px rgba(183, 148, 246, 0.3);
+}
+
+.destacadas-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.galaxia-card {
+  position: relative;
+  height: 280px;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(183, 148, 246, 0.2);
+}
+
+.galaxia-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 40px rgba(183, 148, 246, 0.4);
+}
+
+.galaxia-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.galaxia-card:hover img {
+  transform: scale(1.1);
+}
+
+.galaxia-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10, 14, 39, 0.95) 0%, rgba(147, 155, 209, 0.4) 60%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 20px;
+  transition: background 0.3s ease;
+}
+
+.galaxia-card:hover .galaxia-overlay {
+  background: linear-gradient(to top, rgba(10, 14, 39, 0.98) 0%, rgba(10, 14, 39, 0.6) 70%, transparent 100%);
+}
+
+.galaxia-overlay h4 {
+  color: var(--acento-suave);
+  font-size: 1.3rem;
+  margin: 0 0 8px 0;
+  text-shadow: 0 0 10px rgba(183, 148, 246, 0.5);
+}
+
+.galaxia-overlay p {
+  color:aliceblue;
+  font-size: 0.95rem;
+  margin: 0 0 12px 0;
+  opacity: 0.9;
+}
+
+.galaxia-tipo {
+  display: inline-block;
+  padding: 4px 12px;
+  background: rgba(183, 148, 246, 0.2);
+  color:aliceblue;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(183, 148, 246, 0.3);
+}
+
+/* Formación y Evolución */
+.formacion-galaxias {
+  margin: 50px 0;
+  padding: 40px;
+  background: linear-gradient(135deg, rgba(26, 31, 58, 0.5), rgba(183, 148, 246, 0.05));
+  border-radius: 16px;
+  border: 1px solid rgba(183, 148, 246, 0.2);
+}
+
+.formacion-galaxias h3 {
+  color: var(--acento-suave);
+  font-size: 2.2rem;
+  text-align: center;
+  margin: 0 0 40px 0;
+  text-shadow: 0 0 15px rgba(183, 148, 246, 0.3);
+}
+
+.formacion-content {
+  display: grid;
+  gap: 25px;
+}
+
+.formacion-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.formacion-step {
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, var(--acento), var(--acento-suave));
+  color: #0a0e27;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(183, 148, 246, 0.4);
+}
+
+.formacion-text h4 {
+  color: var(--dorado);
+  font-size: 1.3rem;
+  margin: 0 0 8px 0;
+}
+
+.formacion-text p {
+  color: var(--texto);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  margin: 0;
+  opacity: 0.95;
+}
+
+/* Grupo Local */
+.grupo-local {
+  margin: 50px 0;
+  padding: 40px;
+  background: rgba(255, 216, 141, 0.05);
+  border-radius: 16px;
+  border: 2px solid rgba(255, 216, 141, 0.2);
+}
+
+.grupo-local h3 {
+  color: var(--dorado);
+  font-size: 2.2rem;
+  text-align: center;
+  margin: 0 0 20px 0;
+  text-shadow: 0 0 15px rgba(255, 216, 141, 0.4);
+}
+
+.grupo-local > p {
+  color: var(--texto);
+  font-size: 1.1rem;
+  line-height: 1.8;
+  text-align: center;
+  margin: 0 0 30px 0;
+  opacity: 0.95;
+}
+
+.grupo-local-lista {
+  display: grid;
+  gap: 20px;
+}
+
+.grupo-item {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 20px;
+  background: rgba(26, 31, 58, 0.3);
+  border-radius: 12px;
+  border-left: 4px solid var(--dorado);
+}
+
+.grupo-item .numero {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  background: var(--dorado);
+  color: #0a0e27;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.grupo-info strong {
+  color: var(--acento-suave);
+  font-size: 1.2rem;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.grupo-info p {
+  color: var(--texto);
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+  opacity: 0.9;
+}
+
+/* Curiosidades */
+.curiosidades-galaxias {
+  margin: 50px 0;
+  padding: 40px;
+  background: rgba(183, 148, 246, 0.05);
+  border-radius: 16px;
+  border: 1px solid rgba(183, 148, 246, 0.2);
+}
+
+.curiosidades-galaxias h3 {
+  color: var(--acento-suave);
+  font-size: 2.2rem;
+  text-align: center;
+  margin: 0 0 30px 0;
+  text-shadow: 0 0 15px rgba(183, 148, 246, 0.3);
+}
+
+.curiosidades-galaxias ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 15px;
+}
+
+.curiosidades-galaxias li {
+  color: var(--texto);
+  padding: 15px 20px 15px 50px;
+  background: rgba(26, 31, 58, 0.4);
+  border-radius: 8px;
+  border-left: 3px solid var(--acento);
+  line-height: 1.7;
+  font-size: 1.05rem;
+  position: relative;
+}
+
+.curiosidades-galaxias li::before {
+  content: "⭐";
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+}
+
+/* CTA Explorar */
+.cta-explorar {
+  margin: 50px 0;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, rgba(26, 31, 58, 0.6), rgba(183, 148, 246, 0.15));
+  border-radius: 16px;
+  text-align: center;
+  border: 2px solid rgba(183, 148, 246, 0.3);
+}
+
+.cta-explorar h3 {
+  color: var(--acento-suave);
+  font-size: 2.5rem;
+  margin: 0 0 15px 0;
+  text-shadow: 0 0 20px rgba(183, 148, 246, 0.5);
+}
+
+.cta-explorar p {
+  color: var(--texto);
+  font-size: 1.2rem;
+  margin: 0 0 30px 0;
+  opacity: 0.95;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.btn-cta {
+  display: inline-block;
+  padding: 16px 40px;
+  background: linear-gradient(135deg, var(--acento), var(--acento-suave));
+  color: #0a0e27;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(183, 148, 246, 0.4);
+  font-size: 1.1rem;
+}
+
+.btn-cta:hover {
+  background: linear-gradient(135deg, var(--acento-suave), var(--dorado));
+  transform: translateY(-4px);
+  box-shadow: 0 12px 35px rgba(183, 148, 246, 0.6);
+}
+
+.btn-secondary {
+  background: rgba(183, 148, 246, 0.15);
+  color: var(--acento-suave);
+  border: 2px solid var(--acento);
+}
+
+.btn-secondary:hover {
+  background: var(--acento);
+  color: #0a0e27;
+}

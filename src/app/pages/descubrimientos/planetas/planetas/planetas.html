@@ -1,0 +1,387 @@
+<main class="container">
+  <section class="hero-planetas">
+    <h2>Explorando los Planetas 🪐</h2>
+    <p>Los planetas son cuerpos celestes que orbitan alrededor de una estrella. Nuestro sistema solar cuenta con 8 planetas principales, cada uno con características únicas y fascinantes.</p>
+  </section>
+
+  <section class="sistema-solar">
+    <h3>☉ Nuestro Sistema Solar</h3>
+    <div class="planetas-orden">
+      <div class="planeta-mini planeta-mercurio">
+        <div class="planeta-circulo"></div>
+        <span class="planeta-nombre">Mercurio</span>
+      </div>
+      <div class="planeta-mini planeta-venus">
+        <div class="planeta-circulo"></div>
+        <span class="planeta-nombre">Venus</span>
+      </div>
+      <div class="planeta-mini planeta-tierra">
+        <div class="planeta-circulo"></div>
+        <span class="planeta-nombre">Tierra</span>
+      </div>
+      <div class="planeta-mini planeta-marte">
+        <div class="planeta-circulo"></div>
+        <span class="planeta-nombre">Marte</span>
+      </div>
+      <div class="planeta-mini planeta-jupiter">
+        <div class="planeta-circulo"></div>
+        <span class="planeta-nombre">Júpiter</span>
+      </div>
+      <div class="planeta-mini planeta-saturno">
+        <div class="planeta-circulo"></div>
+        <span class="planeta-nombre">Saturno</span>
+      </div>
+      <div class="planeta-mini planeta-urano">
+        <div class="planeta-circulo"></div>
+        <span class="planeta-nombre">Urano</span>
+      </div>
+      <div class="planeta-mini planeta-neptuno">
+        <div class="planeta-circulo"></div>
+        <span class="planeta-nombre">Neptuno</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="tipos-planetas">
+    <h3>🌍 Tipos de Planetas</h3>
+    <div class="tipos-grid">
+      <div class="tipo-planeta rocosos">
+        <div class="tipo-icon">🪨</div>
+        <h4>Planetas Rocosos</h4>
+        <p>También llamados terrestres o telúricos. Tienen superficie sólida y están compuestos principalmente de silicatos y metales.</p>
+        <div class="planetas-lista">
+          <span>Mercurio</span>
+          <span>Venus</span>
+          <span>Tierra</span>
+          <span>Marte</span>
+        </div>
+      </div>
+
+      <div class="tipo-planeta gaseosos">
+        <div class="tipo-icon">💨</div>
+        <h4>Gigantes Gaseosos</h4>
+        <p>Planetas masivos compuestos principalmente de hidrógeno y helio. No tienen superficie sólida definida.</p>
+        <div class="planetas-lista">
+          <span>Júpiter</span>
+          <span>Saturno</span>
+          <span>Urano</span>
+          <span>Neptuno</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="planetas-destacados">
+    <h3>🌟 Planetas Destacados</h3>
+    <div class="destacados-grid">
+      <div class="planeta-card card-marte" routerLink="/descubrimientos/planetas/marte">
+        <img src="/imagenes/marte11.jpg" alt="marte11">
+        <div class="planeta-overlay">
+          <h4>Marte</h4>
+          <p class="planeta-subtitulo">El Planeta Rojo</p>
+          <div class="planeta-stats">
+            <span>🌡️ -63°C</span>
+            <span>📏 6,779 km</span>
+            <span>🌙 2 lunas</span>
+          </div>
+          <p class="planeta-desc">El planeta más explorado y candidato para futuras colonias humanas.</p>
+        </div>
+      </div>
+
+      <div class="planeta-card card-jupiter" routerLink="/descubrimientos/planetas/jupiter">
+        <img src="/imagenes/jupiter11.jpg" alt="Júpiter">
+        <div class="planeta-overlay">
+          <h4>Júpiter</h4>
+          <p class="planeta-subtitulo">El Gigante del Sistema Solar</p>
+          <div class="planeta-stats">
+            <span>🌡️ -110°C</span>
+            <span>📏 139,820 km</span>
+            <span>🌙 95 lunas</span>
+          </div>
+          <p class="planeta-desc">El planeta más grande, con una tormenta gigante llamada la Gran Mancha Roja.</p>
+        </div>
+      </div>
+
+      <div class="planeta-card card-tierra">
+        <img src="/imagenes/tierra.jpg" alt="Tierra">
+        <div class="planeta-overlay">
+          <h4>Tierra</h4>
+          <p class="planeta-subtitulo">Nuestro Hogar</p>
+          <div class="planeta-stats">
+            <span>🌡️ 15°C</span>
+            <span>📏 12,742 km</span>
+            <span>🌙 1 luna</span>
+          </div>
+          <p class="planeta-desc">El único planeta conocido con vida, cubierto en un 71% por agua.</p>
+        </div>
+      </div>
+
+      <div class="planeta-card card-saturno">
+        <img src="/imagenes/saturno.jpg" alt="Saturno">
+        <div class="planeta-overlay">
+          <h4>Saturno</h4>
+          <p class="planeta-subtitulo">El Señor de los Anillos</p>
+          <div class="planeta-stats">
+            <span>🌡️ -140°C</span>
+            <span>📏 116,460 km</span>
+            <span>🌙 146 lunas</span>
+          </div>
+          <p class="planeta-desc">Famoso por su impresionante sistema de anillos compuestos de hielo y roca.</p>
+        </div>
+      </div>
+
+      <div class="planeta-card card-venus">
+        <img src="/imagenes/venus.jpg" alt="Venus">
+        <div class="planeta-overlay">
+          <h4>Venus</h4>
+          <p class="planeta-subtitulo">El Planeta Infernal</p>
+          <div class="planeta-stats">
+            <span>🌡️ 465°C</span>
+            <span>📏 12,104 km</span>
+            <span>🌙 0 lunas</span>
+          </div>
+          <p class="planeta-desc">El planeta más caliente del sistema solar con una atmósfera tóxica de CO₂.</p>
+        </div>
+      </div>
+
+      <div class="planeta-card card-neptuno">
+        <img src="/imagenes/neptuno.jpg" alt="Neptuno">
+        <div class="planeta-overlay">
+          <h4>Neptuno</h4>
+          <p class="planeta-subtitulo">El Gigante Azul</p>
+          <div class="planeta-stats">
+            <span>🌡️ -200°C</span>
+            <span>📏 49,244 km</span>
+            <span>🌙 14 lunas</span>
+          </div>
+          <p class="planeta-desc">El planeta más alejado del Sol, con vientos supersónicos de hasta 2,100 km/h.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="comparacion-planetas">
+    <h3>📊 Comparación Planetaria</h3>
+    <div class="tabla-container">
+      <table class="tabla-planetas">
+        <thead>
+          <tr>
+            <th>Planeta</th>
+            <th>Tipo</th>
+            <th>Diámetro</th>
+            <th>Distancia al Sol</th>
+            <th>Año (días)</th>
+            <th>Lunas</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="planeta-nombre-tabla">☿ Mercurio</td>
+            <td>Rocoso</td>
+            <td>4,879 km</td>
+            <td>58 millones km</td>
+            <td>88</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td class="planeta-nombre-tabla">♀ Venus</td>
+            <td>Rocoso</td>
+            <td>12,104 km</td>
+            <td>108 millones km</td>
+            <td>225</td>
+            <td>0</td>
+          </tr>
+          <tr>
+            <td class="planeta-nombre-tabla">🌍 Tierra</td>
+            <td>Rocoso</td>
+            <td>12,742 km</td>
+            <td>150 millones km</td>
+            <td>365</td>
+            <td>1</td>
+          </tr>
+          <tr>
+            <td class="planeta-nombre-tabla">♂ Marte</td>
+            <td>Rocoso</td>
+            <td>6,779 km</td>
+            <td>228 millones km</td>
+            <td>687</td>
+            <td>2</td>
+          </tr>
+          <tr>
+            <td class="planeta-nombre-tabla">♃ Júpiter</td>
+            <td>Gaseoso</td>
+            <td>139,820 km</td>
+            <td>778 millones km</td>
+            <td>4,333</td>
+            <td>95</td>
+          </tr>
+          <tr>
+            <td class="planeta-nombre-tabla">♄ Saturno</td>
+            <td>Gaseoso</td>
+            <td>116,460 km</td>
+            <td>1,427 millones km</td>
+            <td>10,759</td>
+            <td>146</td>
+          </tr>
+          <tr>
+            <td class="planeta-nombre-tabla">♅ Urano</td>
+            <td>Gaseoso</td>
+            <td>50,724 km</td>
+            <td>2,871 millones km</td>
+            <td>30,687</td>
+            <td>27</td>
+          </tr>
+          <tr>
+            <td class="planeta-nombre-tabla">♆ Neptuno</td>
+            <td>Gaseoso</td>
+            <td>49,244 km</td>
+            <td>4,495 millones km</td>
+            <td>60,190</td>
+            <td>14</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="zonas-habitables">
+    <h3>🌱 Zona Habitable</h3>
+    <div class="zona-content">
+      <div class="zona-explicacion">
+        <p>
+          La zona habitable (o "zona Ricitos de Oro") es la región alrededor de una estrella 
+          donde las condiciones podrían permitir la existencia de agua líquida en la superficie 
+          de un planeta. No es demasiado caliente ni demasiado fría.
+        </p>
+        <div class="zona-ejemplos">
+          <div class="zona-item zona-dentro">
+            <span class="zona-emoji">✅</span>
+            <div>
+              <strong>Dentro de la zona:</strong>
+              <p>Tierra, y posiblemente Marte en su pasado</p>
+            </div>
+          </div>
+          <div class="zona-item zona-cerca">
+            <span class="zona-emoji">⚠️</span>
+            <div>
+              <strong>En el límite:</strong>
+              <p>Venus (demasiado cerca) y Marte (demasiado lejos)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="exoplanetas">
+    <h3>🔭 Exoplanetas</h3>
+    <div class="exo-content">
+      <p>
+        Los exoplanetas son planetas que orbitan estrellas fuera de nuestro sistema solar. 
+        Hasta la fecha se han descubierto más de 5,000 exoplanetas confirmados.
+      </p>
+      <div class="exo-stats">
+        <div class="exo-stat">
+          <div class="exo-numero">5,000+</div>
+          <div class="exo-label">Exoplanetas confirmados</div>
+        </div>
+        <div class="exo-stat">
+          <div class="exo-numero">4,000+</div>
+          <div class="exo-label">Sistemas estelares</div>
+        </div>
+        <div class="exo-stat">
+          <div class="exo-numero">161</div>
+          <div class="exo-label">Planetas potencialmente habitables</div>
+        </div>
+      </div>
+      <div class="exo-ejemplos">
+        <h4>Exoplanetas Notables:</h4>
+        <ul>
+          <li><strong>Proxima Centauri b:</strong> El exoplaneta más cercano a la Tierra (4.2 años luz)</li>
+          <li><strong>TRAPPIST-1e:</strong> Planeta del tamaño de la Tierra en zona habitable</li>
+          <li><strong>Kepler-452b:</strong> "Primo" de la Tierra, 60% más grande</li>
+          <li><strong>HD 189733b:</strong> Planeta azul donde llueve vidrio fundido</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="curiosidades-planetas">
+    <h3>🎯 Datos Curiosos</h3>
+    <div class="curiosidades-grid">
+      <div class="curiosidad-item">
+        <div class="curiosidad-icon">⏱️</div>
+        <p>Un día en Venus dura más que un año en Venus (243 vs 225 días terrestres)</p>
+      </div>
+      <div class="curiosidad-item">
+        <div class="curiosidad-icon">💎</div>
+        <p>En Júpiter y Saturno podría llover diamantes debido a la presión extrema</p>
+      </div>
+      <div class="curiosidad-item">
+        <div class="curiosidad-icon">🌊</div>
+        <p>Europa (luna de Júpiter) tiene más agua que todos los océanos de la Tierra</p>
+      </div>
+      <div class="curiosidad-item">
+        <div class="curiosidad-icon">🎭</div>
+        <p>Urano gira de lado: su eje está inclinado 98 grados</p>
+      </div>
+      <div class="curiosidad-item">
+        <div class="curiosidad-icon">🌪️</div>
+        <p>La Gran Mancha Roja de Júpiter es una tormenta que dura más de 300 años</p>
+      </div>
+      <div class="curiosidad-item">
+        <div class="curiosidad-icon">⚖️</div>
+        <p>Saturno es tan ligero que flotaría en el agua (si hubiera un océano lo suficientemente grande)</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="exploracion-espacial">
+    <h3>🚀 Exploración Planetaria</h3>
+    <div class="misiones-grid">
+      <div class="mision-card">
+        <div class="mision-planeta">♂ Marte</div>
+        <h4>Misiones Activas</h4>
+        <ul>
+          <li>Perseverance Rover (2021)</li>
+          <li>Curiosity Rover (2012)</li>
+          <li>Ingenuity Helicóptero (2021)</li>
+        </ul>
+      </div>
+      <div class="mision-card">
+        <div class="mision-planeta">♃ Júpiter</div>
+        <h4>Juno</h4>
+        <ul>
+          <li>Estudiando el campo magnético</li>
+          <li>Analizando la atmósfera</li>
+          <li>Investigando el interior</li>
+        </ul>
+      </div>
+      <div class="mision-card">
+        <div class="mision-planeta">♄ Saturno</div>
+        <h4>Legado Cassini</h4>
+        <ul>
+          <li>Descubrió océanos en Encélado</li>
+          <li>Exploró los anillos</li>
+          <li>Estudió Titán en detalle</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-planetas">
+    <h3>🌌 Explora Planetas Individuales</h3>
+    <p>Descubre información detallada sobre cada planeta del sistema solar</p>
+    <div class="cta-buttons">
+      <a routerLink="/descubrimientos/planetas/marte" class="btn-cta">
+        Explorar Marte
+      </a>
+      <a routerLink="/descubrimientos/planetas/jupiter" class="btn-cta">
+        Explorar Júpiter
+      </a>
+      <a routerLink="/glosario" class="btn-cta btn-secondary">
+        Ver Glosario
+      </a>
+    </div>
+  </section>
+</main>

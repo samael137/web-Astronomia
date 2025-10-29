@@ -1,0 +1,247 @@
+:root {
+  --fondo: #070714;
+  --panel: #0f1720;
+  --acento: #66fcf1;
+  --texto: #e6edf3;
+}
+
+/* Header Container */
+.header {
+  background: rgba(15, 23, 32, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(102, 252, 241, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Nav Container */
+.nav {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Logo Section */
+.logo {
+  flex-shrink: 0;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.25rem;
+  transition: color 0.3s ease;
+}
+
+.logo-icon {
+  font-size: 1.8rem;
+  filter: drop-shadow(0 0 8px rgba(102, 252, 241, 0.6));
+}
+
+.logo-text {
+  background: linear-gradient(135deg, var(--acento), #45a3dc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.logo-link:hover {
+  color: var(--acento);
+}
+
+/* Menu Toggle Button (Mobile) */
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  z-index: 1001;
+}
+
+.hamburger {
+  width: 28px;
+  height: 3px;
+  background: var(--acento);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+/* Navigation Menu */
+.nav-menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 6px;
+  align-items: center;
+}
+
+.nav-menu li {
+  margin: 0;
+}
+
+.nav-menu a {
+  display: block;
+  padding: 10px 18px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.nav-menu a::after {
+  content: '';
+  position: absolute;
+  bottom: 6px;
+  left: 18px;
+  right: 18px;
+  height: 2px;
+  background: var(--acento);
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.nav-menu a:hover {
+  color: var(--acento);
+  background: #66fcf1;
+}
+
+.nav-menu a:hover::after {
+  transform: scaleX(1);
+}
+
+.nav-menu a.active {
+  color: var(--acento);
+  background: #66fcf1;
+}
+
+.nav-menu a.active::after {
+  transform: scaleX(1);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 15px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  border-bottom: 1px solid rgba(183, 148, 246, 0.1);
+}
+
+.logo {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--acento);
+  box-shadow: 0 0 15px rgba(183, 148, 246, 0.5);
+}
+
+.site-title {
+  color: var(--acento-suave);
+  font-size: 1.8rem;
+  margin: 0;
+  text-shadow: 0 0 15px rgba(183, 148, 246, 0.4);
+}
+
+
+
+
+
+
+/* Responsive Styles */
+/* ... tus estilos anteriores ... */
+
+/* Dropdown / Submenú */
+.dropdown {
+  position: relative;
+}
+
+.dropdown > a {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.dropdown-arrow {
+  font-size: 0.7rem;
+  transition: transform 0.3s ease;
+}
+
+.dropdown:hover .dropdown-arrow {
+  transform: rotate(180deg);
+}
+
+/* Submenú */
+.submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  background: rgba(26, 31, 58, 0.98);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(183, 148, 246, 0.2);
+  border-radius: 8px;
+  padding: 8px 0;
+  margin-top: 5px;
+  list-style: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+}
+
+.submenu.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.submenu li {
+  margin: 0;
+}
+
+.submenu a {
+  display: block;
+  padding: 10px 20px;
+  color: #f0f4ff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  border-radius: 0;
+}
+
+.submenu a:hover {
+  background: rgba(183, 148, 246, 0.15);
+  color: var(--acento-suave);
+  padding-left: 25px;
+}
+
+.submenu a::after {
+  display: none;
+}
+
+/* Línea divisoria en submenú */
+.submenu li:not(:last-child) {
+  border-bottom: 1px solid rgba(183, 148, 246, 0.1);
+}

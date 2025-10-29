@@ -1,0 +1,70 @@
+<header class="header">
+  <nav class="nav">
+    <div class="logo">
+      <a routerLink="/" class="logo-link">
+        <span class="logo-icon">🌌</span>
+        <span class="logo-text">Web Astronomía</span>
+      </a>
+    </div>
+    
+    <button class="menu-toggle" (click)="toggleMenu()" aria-label="Toggle menu">
+      <span class="hamburger"></span>
+      <span class="hamburger"></span>
+      <span class="hamburger"></span>
+    </button>
+    
+    <ul class="nav-menu" [class.active]="menuAbierto">
+      <li><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" (click)="menuAbierto = false">Inicio</a></li>
+      <li><a routerLink="/glosario" routerLinkActive="active" (click)="menuAbierto = false">Glosario</a></li>
+      <li><a routerLink="/acerca" routerLinkActive="active" (click)="menuAbierto = false">Acerca</a></li>
+      <li><a routerLink="/contacto" routerLinkActive="active" (click)="menuAbierto = false">Contacto</a></li>
+      
+      <!-- MENÚ CON SUBMENÚ DESPLEGABLE -->
+      <li class="dropdown" (mouseenter)="abrirSubmenu('planetas')" (mouseleave)="cerrarSubmenu()">
+        <a routerLink="/descubrimientos/planetas" routerLinkActive="active" (click)="menuAbierto = false">
+          Planetas <span class="dropdown-arrow">▼</span>
+        </a>
+        
+        <!-- SUBMENÚ -->
+        <ul class="submenu" [class.show]="submenuAbierto === 'planetas'">
+          <li><a routerLink="/descubrimientos/planetas" (click)="menuAbierto = false">Todos los Planetas</a></li>
+          <li><a routerLink="/descubrimientos/planetas/jupiter" (click)="menuAbierto = false">Júpiter</a></li>
+          <li><a routerLink="/descubrimientos/planetas/marte" (click)="menuAbierto = false">Marte</a></li>
+        </ul>
+      </li>
+      
+      <!-- GALAXIAS CON SUBMENÚ -->
+      <li class="dropdown" (mouseenter)="abrirSubmenu('galaxias')" (mouseleave)="cerrarSubmenu()">
+        <a routerLink="/descubrimientos/galaxias" routerLinkActive="active" (click)="menuAbierto = false">
+          Galaxias <span class="dropdown-arrow">▼</span>
+        </a>
+        <ul class="submenu" [class.show]="submenuAbierto === 'galaxias'">
+          <li><a routerLink="/descubrimientos/galaxias" (click)="menuAbierto = false">Todas las Galaxias</a></li>
+          <li><a routerLink="/descubrimientos/galaxias/via-lactea" (click)="menuAbierto = false">Vía Láctea</a></li>
+        </ul>
+      </li>
+      
+      <!-- ESTRELLAS CON SUBMENÚ -->
+      <li class="dropdown" (mouseenter)="abrirSubmenu('estrellas')" (mouseleave)="cerrarSubmenu()">
+        <a routerLink="/descubrimientos/estrellas" routerLinkActive="active" (click)="menuAbierto = false">
+          Estrellas <span class="dropdown-arrow">▼</span>
+        </a>
+        <ul class="submenu" [class.show]="submenuAbierto === 'estrellas'">
+          <li><a routerLink="/descubrimientos/estrellas" (click)="menuAbierto = false">Todas las Estrellas</a></li>
+          <li><a routerLink="/descubrimientos/estrellas/supernovas" (click)="menuAbierto = false">Supernovas</a></li>
+        </ul>
+      </li>
+      
+      <!-- AGUJEROS NEGROS CON SUBMENÚ -->
+      <li class="dropdown" (mouseenter)="abrirSubmenu('agujeros')" (mouseleave)="cerrarSubmenu()">
+        <a routerLink="/descubrimientos/agujeros-negros" routerLinkActive="active" (click)="menuAbierto = false">
+          Agujeros Negros <span class="dropdown-arrow">▼</span>
+        </a>
+        <ul class="submenu" [class.show]="submenuAbierto === 'agujeros'">
+          <li><a routerLink="/descubrimientos/agujeros-negros" (click)="menuAbierto = false">Todos los Agujeros Negros</a></li>
+          <li><a routerLink="/descubrimientos/agujeros-negros/singularidad" (click)="menuAbierto = false">Singularidad</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+</header>

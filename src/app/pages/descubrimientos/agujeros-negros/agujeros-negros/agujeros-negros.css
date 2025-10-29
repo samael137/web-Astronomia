@@ -1,0 +1,693 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Hero Section */
+.hero-agujeros-negros {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #000000 0%, #434343 100%);
+  border-radius: 16px;
+  color: white;
+  margin-bottom: 3rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.hero-agujeros-negros h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
+}
+
+.hero-agujeros-negros p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Agujero Negro Principal */
+.agujero-negro-principal {
+  margin-bottom: 4rem;
+}
+
+.agujero-negro-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  padding: 2rem;
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.agujero-negro-imagen {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.agujero-negro-imagen:hover {
+  transform: scale(1.05);
+}
+
+.agujero-negro-info h3 {
+  font-size: 2rem;
+  color: #000;
+  margin-bottom: 1rem;
+}
+
+.agujero-negro-info p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.datos-agujero-negro {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.dato-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.8rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #000;
+}
+
+.dato-label {
+  font-weight: 600;
+  color: #000;
+}
+
+.dato-valor {
+  color: #333;
+}
+
+/* Tipos de Agujeros Negros */
+.tipos-agujeros-negros {
+  margin-bottom: 4rem;
+}
+
+.tipos-agujeros-negros h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.clasificacion-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.clase-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-top: 4px solid;
+}
+
+.tipo-estelar { border-top-color: #2c3e50; }
+.tipo-intermedio { border-top-color: #34495e; }
+.tipo-supermasivo { border-top-color: #000000; }
+.tipo-primordial { border-top-color: #7f8c8d; }
+
+.clase-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.clase-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.clase-letra {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #000;
+}
+
+.clase-temp {
+  font-size: 0.9rem;
+  padding: 0.4rem 0.8rem;
+  background: #f8f9fa;
+  border-radius: 20px;
+  color: #666;
+}
+
+.clase-card h4 {
+  font-size: 1.4rem;
+  color: #333;
+  margin-bottom: 0.8rem;
+}
+
+.clase-card p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.ejemplo {
+  font-size: 0.9rem;
+  color: #888;
+  font-style: italic;
+}
+
+/* Anatomía del Agujero Negro */
+.anatomia-agujero-negro {
+  margin-bottom: 4rem;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  border-radius: 16px;
+  color: white;
+}
+
+.anatomia-agujero-negro h3 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.anatomia-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.anatomia-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.anatomia-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.anatomia-icono {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.anatomia-card h4 {
+  font-size: 1.4rem;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.anatomia-card p {
+  color: #ccc;
+  line-height: 1.6;
+}
+
+/* Ciclo de Vida/Formación */
+.ciclo-vida {
+  margin-bottom: 4rem;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 16px;
+}
+
+.ciclo-vida h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 3rem;
+}
+
+.ciclo-diagrama {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.ciclo-etapa {
+  flex: 1;
+  min-width: 200px;
+  max-width: 250px;
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.ciclo-etapa:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.etapa-numero {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #000000 0%, #434343 100%);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.ciclo-etapa h4 {
+  font-size: 1.2rem;
+  color: #000;
+  margin: 1rem 0 0.8rem 0;
+  text-align: center;
+}
+
+.ciclo-etapa p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.ciclo-flecha {
+  font-size: 2rem;
+  color: #434343;
+  font-weight: 700;
+}
+
+/* Estadísticas */
+.estadisticas-agujeros-negros {
+  margin-bottom: 4rem;
+}
+
+.estadisticas-agujeros-negros h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.stats-agujeros-negros-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.stat-agujero-negro {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.stat-agujero-negro:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.stat-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.stat-numero {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 0.5rem;
+}
+
+.stat-desc {
+  color: #666;
+  font-size: 1rem;
+}
+
+/* Agujeros Negros Famosos */
+.agujeros-negros-famosos {
+  margin-bottom: 4rem;
+}
+
+.agujeros-negros-famosos h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.famosas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.agujero-negro-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  border-left: 4px solid #000;
+}
+
+.agujero-negro-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.agujero-negro-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.agujero-negro-header h4 {
+  font-size: 1.4rem;
+  color: #000;
+  margin: 0;
+}
+
+.agujero-negro-badge {
+  background: linear-gradient(135deg, #000000 0%, #434343 100%);
+  color: white;
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.agujero-negro-card p {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.agujero-negro-datos-mini {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+}
+
+.agujero-negro-datos-mini span {
+  padding: 0.4rem 0.8rem;
+  background: #f8f9fa;
+  border-radius: 6px;
+  color: #666;
+}
+
+/* Fenómenos */
+.fenomenos-section {
+  margin-bottom: 4rem;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  border-radius: 16px;
+}
+
+.fenomenos-section h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 3rem;
+}
+
+.fenomenos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.fenomeno-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.fenomeno-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.fenomeno-card h4 {
+  font-size: 1.3rem;
+  color: #000;
+  margin-bottom: 1rem;
+}
+
+.fenomeno-card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Curiosidades */
+.curiosidades-agujeros-negros {
+  margin-bottom: 4rem;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #1a1a1a 0%, #2d2d2d 100%);
+  border-radius: 16px;
+  color: white;
+}
+
+.curiosidades-agujeros-negros h3 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.curiosidades-agujeros-negros ul {
+  list-style: none;
+  padding: 0;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.curiosidades-agujeros-negros li {
+  padding: 1.5rem;
+  margin-bottom: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+  padding-left: 3rem;
+  position: relative;
+  transition: all 0.3s ease;
+  line-height: 1.7;
+  color: #ccc;
+}
+
+.curiosidades-agujeros-negros li::before {
+  content: '⚫';
+  position: absolute;
+  left: 1rem;
+  font-size: 1.5rem;
+}
+
+.curiosidades-agujeros-negros li:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateX(10px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* Subtemas */
+.subtemas-agujeros-negros {
+  margin-bottom: 4rem;
+}
+
+.subtemas-agujeros-negros h3 {
+  font-size: 2rem;
+  text-align: center;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+.subtemas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.subtema-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.subtema-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(90deg, #000000, #434343);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+.subtema-card:hover::before {
+  transform: scaleX(1);
+}
+
+.subtema-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.subtema-icon {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.subtema-card h4 {
+  font-size: 1.4rem;
+  color: #000;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.subtema-card p {
+  color: #666;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.subtema-arrow {
+  display: block;
+  text-align: center;
+  font-size: 1.5rem;
+  color: #000;
+  font-weight: 700;
+}
+
+/* CTA Section */
+.cta-agujeros-negros {
+  text-align: center;
+  padding: 3rem 2rem;
+  background: linear-gradient(135deg, #000000 0%, #434343 100%);
+  border-radius: 16px;
+  color: white;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.cta-agujeros-negros h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.cta-agujeros-negros p {
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn-cta {
+  padding: 1rem 2rem;
+  background: white;
+  color: #000;
+  text-decoration: none;
+  border-radius: 50px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.btn-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  background: #f8f9fa;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.btn-secondary:hover {
+  background: white;
+  color: #000;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .hero-agujeros-negros h2,
+  .tipos-agujeros-negros h3,
+  .anatomia-agujero-negro h3,
+  .ciclo-vida h3,
+  .estadisticas-agujeros-negros h3,
+  .agujeros-negros-famosos h3,
+  .fenomenos-section h3,
+  .curiosidades-agujeros-negros h3,
+  .subtemas-agujeros-negros h3,
+  .cta-agujeros-negros h3 {
+    font-size: 1.5rem;
+  }
+
+  .agujero-negro-content {
+    grid-template-columns: 1fr;
+  }
+
+  .ciclo-diagrama {
+    flex-direction: column;
+  }
+
+  .ciclo-flecha {
+    transform: rotate(90deg);
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+
+  .btn-cta {
+    width: 100%;
+  }
+}
